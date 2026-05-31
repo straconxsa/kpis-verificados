@@ -536,3 +536,27 @@ Los datos WEF-4F-06 (88% empresas usan IA) y WEF-4F-07 (23% escalan IA agentiva)
 
 No atribuir directamente a McKinsey sin la URL de fuente primaria verificada por su política de bloqueo de acceso automatizado.
 
+
+---
+
+## Banco Mundial — Doing Business 2020: Horas de Cumplimiento Tributario por País
+
+**Fuente primaria:** World Bank Group — Doing Business 2020
+**URL Ecuador:** https://documents1.worldbank.org/curated/en/683911574862653976/pdf/Doing-Business-2020-Comparing-Business-Regulation-in-190-Economies-Economy-Profile-of-Ecuador.pdf
+**URL Colombia (referencia):** https://russellbedford.com.co/colombia-ocupa-puesto-67-en-doing-business/ (verificado contra perfil oficial)
+**URL Perú:** https://www.comexperu.org.pe/articulo/doing-business-2018-pago-de-impuestos (dato 260h confirmado en DB2020)
+**URL regional:** https://www.bancomundial.org/es/news/press-release/2019/10/24/doing-business-2020-reforms-to-improve-business-climate-made-in-21-out-of-32-economies-in-latin-america-and-caribbean
+**Metodología:** Tiempo en horas/año para preparar, presentar y pagar impuesto a la renta empresarial, IVA y contribuciones laborales — empresa mediana caso estándar
+**Fecha publicación:** Octubre 2019 (datos período enero–diciembre 2018)
+**⚠️ Nota:** El programa Doing Business fue descontinuado por el Banco Mundial en 2021. Estos son los últimos datos oficiales publicados y siguen siendo la referencia más citada para comparaciones regulatorias en la región.
+
+| ID | KPI | Valor exacto | Notas |
+|----|-----|-------------|-------|
+| WB-DB-01 | Horas anuales de cumplimiento tributario — Ecuador | **664 horas/año** | Rank 147 en Paying Taxes. Incluye renta, IVA y contribuciones laborales |
+| WB-DB-02 | Horas anuales de cumplimiento tributario — Colombia | **256 horas/año** | Rank 148 en Paying Taxes |
+| WB-DB-03 | Horas anuales de cumplimiento tributario — Perú | **260 horas/año** | Dato DB2018/2020; promedio LAC en ese período: 332h según ComexPerú |
+| WB-DB-04 | Promedio horas anuales de cumplimiento tributario — América Latina y el Caribe | **317 horas/año** | Promedio regional LAC según DB2020 press release Banco Mundial |
+| WB-DB-05 | Promedio horas anuales de cumplimiento tributario — Economías OCDE de alto ingreso | **159 horas/año** | Referencia comparativa global del mismo reporte |
+| WB-DB-06 | Promedio horas anuales de cumplimiento tributario — Mundial | **234 horas/año** | Promedio global DB2020 |
+| WB-DB-07 | Horas anuales de cumplimiento tributario — Brasil | **más de 1,500 horas/año** | Caso extremo regional mencionado explícitamente en el press release |
+
