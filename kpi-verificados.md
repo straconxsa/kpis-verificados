@@ -307,9 +307,9 @@
 |----|-----|-------------|-------|
 | ACC-GVM-01 | Valor empresarial (EV) que "migró" entre empresas durante la última década | **$27 billones** | El ritmo de migración se ha duplicado en la Era de la IA |
 | ACC-GVM-02 | Porcentaje de las empresas más grandes por ingresos que no estaban en la lista hace una década | **20%** | — |
-| ACC-GVM-03 | Ex-Líderes de Valor que han caído de su posición en la última década | **1 de cada 4** | — |
-| ACC-GVM-04 | Crecimiento de ganancias de Value Leaders vs. competidores | **casi 3×** | — |
-| ACC-GVM-05 | Crecimiento de valuación empresarial de Value Leaders vs. pares | **más de 7×** | — |
+| ACC-GVM-03 | Ex-Líderes de Valor que han caído de su posición en la última década | **1 de cada 4** · **[USADO: page_estrategia-precio-posicionamiento · 2026-06-03]** | — |
+| ACC-GVM-04 | Crecimiento de ganancias de Value Leaders vs. competidores | **casi 3×** · **[USADO: page_estrategia-precio-posicionamiento · 2026-06-03]** | — |
+| ACC-GVM-05 | Crecimiento de valuación empresarial de Value Leaders vs. pares | **más de 7×** · **[USADO: page_estrategia-precio-posicionamiento · 2026-06-03]** | — |
 | ACC-GVM-06 | El mercado es más orientado al futuro que antes | **25% más future-focused** | Definido por múltiplos de ganancias crecientes |
 
 ---
