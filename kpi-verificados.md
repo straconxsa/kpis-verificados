@@ -247,9 +247,9 @@
 
 | ID | KPI | Valor exacto | Notas |
 |----|-----|-------------|-------|
-| BCG-VL-01 | Ejecutivos que dicen liderar o planear una transformación | **+85%** | — |
+| BCG-VL-01 | Ejecutivos que dicen liderar o planear una transformación | **+85%** | — | `usado_en: serie-erp-perspectiva-ceo · 2026-06-05` |
 | BCG-VL-02 | Transformaciones que alcanzan los resultados previstos | **menos de 1 de cada 3** | — | `usado_en: erp-implementacion-precio-resultado · 2026-06-05` |
-| BCG-VL-03 | Pérdida de valor anticipado por factores internos en programas de transformación (transformation value leakage) | **10%–20%** | Antes de considerar inflación, divisas o presiones externas de mercado |
+| BCG-VL-03 | Pérdida de valor anticipado por factores internos en programas de transformación (transformation value leakage) | **10%–20%** | Antes de considerar inflación, divisas o presiones externas de mercado | `usado_en: serie-erp-perspectiva-cfo · 2026-06-05` |
 
 ---
 
@@ -289,7 +289,7 @@
 | ACC-POC-12 | Organizaciones que reportan impacto sostenido de IA a escala empresarial | **solo 32%** | — |
 | ACC-POC-13 | Empleados que dicen trabajar regularmente con agentes de IA | **32%** | Solo 27% dice estar cómodo delegando tareas a ellos |
 | ACC-POC-14 | Empleados que prueban herramientas de IA antes de consultar a un colega | **39%** | Caída de 15pp vs. verano 2025 |
-| ACC-POC-15 | Empleados que se sienten co-creadores activos en cómo la IA cambia su trabajo | **solo 20%** | — |
+| ACC-POC-15 | Empleados que se sienten co-creadores activos en cómo la IA cambia su trabajo | **solo 20%** | — | `usado_en: serie-erp-perspectiva-usuario · 2026-06-05` |
 | ACC-POC-16 | Empleados que dicen que una formación clara les daría más confianza con las herramientas de IA | **43%** | — |
 | ACC-POC-17 | Empleados que reportan cambio positivo en su capacidad de aprender y desarrollar nuevas habilidades | **79%** | También: 72% en innovar, 68% en mayor compromiso |
 | ACC-POC-18 | Empleados cuya formación los ha preparado para cambios de rol | **solo 40%** | — |
@@ -333,7 +333,7 @@
 | ACC-TR-08 | Empleados que trabajan en equipos adaptables habilitados por IA | **solo 19%** | La mayoría de equipos carece de herramientas y claridad para colaborar con IA |
 | ACC-TR-09 | Talent Reinventors más propensos a tener datos de skills dinámicos e informados por IA | **16.5× más probable** | — |
 | ACC-TR-10 | Organizaciones que integran aprendizaje en cultura y flujos de trabajo con herramientas de IA | **solo 25%** | — |
-| ACC-TR-11 | Trabajadores que reportan sobrecarga cognitiva | **+50%** | También: 31% burnout, 23% pérdida de agencia |
+| ACC-TR-11 | Trabajadores que reportan sobrecarga cognitiva | **+50%** | También: 31% burnout, 23% pérdida de agencia | `usado_en: serie-erp-perspectiva-usuario · 2026-06-05` |
 
 ---
 
@@ -377,10 +377,10 @@
 | ID | KPI | Valor exacto | Notas |
 |----|-----|-------------|-------|
 | ACC-DPE-01 | Horas de trabajo relacionadas con transacciones dentro de procesos de negocio (coordinación, gestión de información, alineación) | **más del 40%** | — |
-| ACC-DPE-02 | Líderes C-suite que acuerdan que la IA agentiva inaugura una nueva era de transformación de procesos | **87%** | — |
-| ACC-DPE-03 | Líderes que reportan que su organización rediseña procesos con IA en el núcleo | **20%** | — |
+| ACC-DPE-02 | Líderes C-suite que acuerdan que la IA agentiva inaugura una nueva era de transformación de procesos | **87%** | — | `usado_en: serie-erp-perspectiva-ia · 2026-06-05` |
+| ACC-DPE-03 | Líderes que reportan que su organización rediseña procesos con IA en el núcleo | **20%** | — | `usado_en: serie-erp-perspectiva-ia · 2026-06-05` |
 | ACC-DPE-04 | Líderes que adoptan enfoque incremental (mejorar procesos existentes con IA paso a paso) | **29%** | — |
-| ACC-DPE-05 | Tareas de proceso que pueden reinventarse fundamentalmente con el uso efectivo de agentes de IA | **~1/3** | Según análisis económico de Accenture |
+| ACC-DPE-05 | Tareas de proceso que pueden reinventarse fundamentalmente con el uso efectivo de agentes de IA | **~1/3** | Según análisis económico de Accenture | `usado_en: serie-erp-perspectiva-ia · 2026-06-05` |
 | ACC-DPE-06 | Reducción de costos de planificación de producción con Virtual Factory (BMW) | **hasta 30%** | Colapso de validación de 4 semanas a 3 días |
 | ACC-DPE-07 | Reducción de tiempos de prueba en packaging sostenible con digital twin (Unilever, fábrica Tinsukia) | **84%** | Aumento de experimentos de 2 a 30 por año |
 | ACC-DPE-08 | Reducción en uso de plástico virgen (Unilever, Tinsukia) | **21%** | — |
@@ -483,12 +483,12 @@
 |----|-----|-------------|-------|
 | BCG-FOF-01 | Costos G&A de empresas best-in-class con funciones del futuro | **3%–5% de ingresos** | vs. ~8% promedio del mercado |
 | BCG-FOF-02 | Diferencia en costos G&A entre líderes y promedio (empresa $10B revenue) | **$300–500M anuales** | Solo en overhead |
-| BCG-FOF-03 | Empresas que han fallado en capturar valor de IA por no rediseñar el modelo operativo | **hasta 95%** | Observación BCG de tendencia amplia |
+| BCG-FOF-03 | Empresas que han fallado en capturar valor de IA por no rediseñar el modelo operativo | **hasta 95%** | Observación BCG de tendencia amplia | `usado_en: serie-erp-perspectiva-cto, serie-erp-perspectiva-ia · 2026-06-05` |
 | BCG-FOF-04 | CEOs que dicen su organización está bien posicionada para IA vs. competidores | **~80%** | Encuesta BCG a más de 200 ejecutivos corporativos |
 | BCG-FOF-05 | CEOs que tienen los requisitos previos fundamentales para adoptar IA | **solo 25%** | Misma encuesta BCG |
 | BCG-FOF-06 | CEOs cuyos direct reports están en funciones G&A | **80%+ con 40%+ de reports en G&A** | 70% dice que esos arreglos deberían consolidarse |
 | BCG-FOF-07 | Reducción de headcount funcional con modelo FoF a lo largo del tiempo | **25%–40%** | Principalmente en capas intermedias |
-| BCG-FOF-08 | Reducción de ciclos de decisión con workflows always-on | **50%–90%** | vs. ciclos de reporte periódicos |
+| BCG-FOF-08 | Reducción de ciclos de decisión con workflows always-on | **50%–90%** | vs. ciclos de reporte periódicos | `usado_en: serie-erp-perspectiva-cto · 2026-06-05` |
 | BCG-FOF-09 | Transacciones de finanzas manejadas automáticamente sin intervención humana (objetivo CFOs) | **80%** | Ambición emergente en organizaciones líderes |
 | BCG-FOF-10 | Inversión típica para transformación FoF como % de ingresos anuales | **0.3%–1%** | Periodo de 18–36 meses, payback en 12–30 meses |
 | BCG-FOF-11 | Automatización de trabajos rutinarios con IA en funciones corporativas | **60%–70%** | En casos documentados |
