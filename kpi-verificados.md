@@ -2,7 +2,7 @@
 
 > **Protocolo:** Este archivo contiene ÚNICAMENTE datos verificados contra fuente primaria.
 > Ningún número en este archivo fue generado por IA sin verificación.
-> Última actualización: 2026-05-31
+> Última actualización: 2026-05-28
 
 ---
 
@@ -166,7 +166,7 @@
 | ID | KPI | Valor exacto | Notas |
 |----|-----|-------------|-------|
 | BCG-COST-01 | Empresas que reportan valor mínimo o nulo de IA pese a inversión significativa | **60%** | Incluye reducciones de costos o ganancias de ingresos |
-| BCG-COST-02 | Distribución del valor en implementación de IA: algoritmos / tecnología y datos / gestión del cambio de procesos | **10% / 20% / 70%** | El 70% proviene de rediseñar flujos de trabajo, no de la IA misma |
+| BCG-COST-02 | Distribución del valor en implementación de IA: algoritmos / tecnología y datos / gestión del cambio de procesos | **10% / 20% / 70%** | El 70% proviene de rediseñar flujos de trabajo, no de la IA misma | `usado_en: erp-implementacion-precio-resultado · 2026-06-05` |
 | BCG-COST-03 | Líderes de IA vs. pares — reducción de costos | **3× mayor** | — |
 | BCG-COST-04 | Líderes de IA vs. pares — márgenes EBIT | **1.6× mayores** | — |
 | BCG-COST-05 | Líderes de IA vs. pares — retorno sobre capital invertido (ROIC) | **2.7× mayor** | — |
@@ -248,7 +248,7 @@
 | ID | KPI | Valor exacto | Notas |
 |----|-----|-------------|-------|
 | BCG-VL-01 | Ejecutivos que dicen liderar o planear una transformación | **+85%** | — |
-| BCG-VL-02 | Transformaciones que alcanzan los resultados previstos | **menos de 1 de cada 3** | — |
+| BCG-VL-02 | Transformaciones que alcanzan los resultados previstos | **menos de 1 de cada 3** | — | `usado_en: erp-implementacion-precio-resultado · 2026-06-05` |
 | BCG-VL-03 | Pérdida de valor anticipado por factores internos en programas de transformación (transformation value leakage) | **10%–20%** | Antes de considerar inflación, divisas o presiones externas de mercado |
 
 ---
@@ -307,9 +307,9 @@
 |----|-----|-------------|-------|
 | ACC-GVM-01 | Valor empresarial (EV) que "migró" entre empresas durante la última década | **$27 billones** | El ritmo de migración se ha duplicado en la Era de la IA |
 | ACC-GVM-02 | Porcentaje de las empresas más grandes por ingresos que no estaban en la lista hace una década | **20%** | — |
-| ACC-GVM-03 | Ex-Líderes de Valor que han caído de su posición en la última década | **1 de cada 4** · **[USADO: page_estrategia-precio-posicionamiento · 2026-06-03]** | — |
-| ACC-GVM-04 | Crecimiento de ganancias de Value Leaders vs. competidores | **casi 3×** · **[USADO: page_estrategia-precio-posicionamiento · 2026-06-03]** | — |
-| ACC-GVM-05 | Crecimiento de valuación empresarial de Value Leaders vs. pares | **más de 7×** · **[USADO: page_estrategia-precio-posicionamiento · 2026-06-03]** | — |
+| ACC-GVM-03 | Ex-Líderes de Valor que han caído de su posición en la última década | **1 de cada 4** | — |
+| ACC-GVM-04 | Crecimiento de ganancias de Value Leaders vs. competidores | **casi 3×** | — |
+| ACC-GVM-05 | Crecimiento de valuación empresarial de Value Leaders vs. pares | **más de 7×** | — |
 | ACC-GVM-06 | El mercado es más orientado al futuro que antes | **25% más future-focused** | Definido por múltiplos de ganancias crecientes |
 
 ---
@@ -534,80 +534,4 @@ Los datos WEF-4F-06 (88% empresas usan IA) y WEF-4F-07 (23% escalan IA agentiva)
 > "El 88% de las organizaciones globales utilizan IA en al menos una función de negocio en 2025 (McKinsey, citado por WEF)."
 
 No atribuir directamente a McKinsey sin la URL de fuente primaria verificada por su política de bloqueo de acceso automatizado.
-
-
----
-
-## BCG — "The Financial Opportunity Hiding in Your Balance Sheet" 2025
-
-**Fuente primaria:** Boston Consulting Group
-**URL:** https://www.bcg.com/publications/2025/three-factors-driving-firms-to-improve-balance-sheets
-**PDF:** https://web-assets.bcg.com/pdf-src/prod-live/three-factors-driving-firms-to-improve-balance-sheets.pdf
-**Fecha publicación:** 30 enero 2025
-**Autores:** Jay Sharma, Clemens Elgeti, Lorenz Dolezalek, Tuukka Seppä, Pascal Vogt, Alexander Roos
-
-| ID | KPI | Valor exacto | Notas |
-|----|-----|-------------|-------|
-| BCG-BS-01 | Mejora en ganancias por optimización del balance sheet | **5% en promedio, hasta 10% en algunas empresas** | Basado en experiencia BCG con clientes |
-| BCG-BS-02 | Costo de cada nuevo dólar de capital (cash o capital de trabajo) vs. hace pocos años | **hasta 2×** | Por el entorno de tasas elevadas |
-| BCG-BS-03 | Cash corporativo promedio en EE.UU. como % del activo total | **~20%** | Contexto de mayor cautela ante incertidumbre global |
-| BCG-BS-04 | Crecimiento proyectado del gasto corporativo en GenAI (CAGR sobre 5-6 años) | **36%** | Citando Forrester — contexto de presión sobre el balance sheet |
-| BCG-BS-05 | Crecimiento del gasto en intereses como % de ingresos en S&P 500 no financiero (Q1 2022 a Q2 2024) | **de 130 a 165 puntos básicos** | Más de $15B en salidas adicionales |
-
----
-
-## BCG — "A Resilient Balance Sheet Pays Off in Uncertain Times" 2023
-
-**Fuente primaria:** Boston Consulting Group
-**URL:** https://www.bcg.com/publications/2023/why-a-resilient-balance-sheet-is-critical-to-creating-value
-**Fecha publicación:** 20 enero 2023
-**Autores:** Alexander Roos, Pascal Vogt, Michele Rigoni, Lorenzo Fantini, Tobias Wens, Clemens Elgeti, Aljoscha Zahner
-**Nota de uso:** Datos cualitativos basados en experiencia BCG. No encuesta con muestra declarada.
-
-| ID | KPI | Valor exacto | Notas |
-|----|-----|-------------|-------|
-| BCG-RBS-01 | Mejora potencial en EBIT por fortalecimiento del balance sheet | **10%–20%** | Basado en experiencia BCG; impulsado por mejor gestión de cuentas por cobrar, activos y riesgo financiero |
-| BCG-RBS-02 | Plazo para capturar valor de optimización del balance sheet | **3–6 meses** para primeros impactos, **12–24 meses** para transformación completa | — |
-
----
-
-## Atradius — Payment Practices Barometer North America 2025
-
-**Fuente primaria:** Atradius N.V. (aseguradora especializada en crédito comercial)
-**URL reporte:** https://group.atradius.com/knowledge-and-research/reports/b2b-payment-practices-trends-in-north-america-2025
-**PDF:** https://atradius.us/dam/jcr:edec3f47-2fa6-4da7-b966-6b5e989c39a7/payment-practices-barometer-north-america-2025-en.pdf
-**Fecha encuesta:** entre fin de Q2 y mediados de Q3 2025
-**Muestra:** 660 empresas — 240 EE.UU., 210 Canadá, 210 México — manufactura, comercio mayorista, distribución y servicios
-**Nota metodológica:** Encuesta CAWI. Cubre Norteamérica (Canadá, México, EE.UU.). No incluye Colombia, Ecuador ni Sudamérica directamente, pero México es el proxy geográfico más cercano para LATAM disponible en esta fuente.
-
-### México
-
-| ID | KPI | Valor exacto | Notas |
-|----|-----|-------------|-------|
-| ATRA-MX-01 | Ventas B2B realizadas a crédito en México | **61%** | Tres cuartas partes de empresas aumentaron su oferta de crédito comercial |
-| ATRA-MX-02 | Plazo de pago promedio en México | **50 días** desde la facturación | — |
-| ATRA-MX-03 | Facturas B2B a crédito que están vencidas en México | **41%** | Principalmente por restricciones de liquidez del cliente |
-| ATRA-MX-04 | Deudas incobrables como % de facturas vencidas de largo plazo en México | **4%** | Riesgo material aunque relativamente bajo |
-| ATRA-MX-05 | Razón #1 de pago tardío en México | **Problemas de liquidez del cliente (41%)** | Seguido por: demoras en procesos de pago (38%), disputas de factura (37%), disrupciones de cadena (30%) |
-| ATRA-MX-06 | Empresas mexicanas que acortaron su DSO en los últimos 12 meses | **50%** | Señal de esfuerzos de cobranza más activos |
-| ATRA-MX-07 | Empresas mexicanas confiadas en que el riesgo de insolvencia no empeorará | **66%** | Perspectiva positiva moderada |
-
-### EE.UU. (referencia comparativa)
-
-| ID | KPI | Valor exacto | Notas |
-|----|-----|-------------|-------|
-| ATRA-US-01 | Facturas B2B a crédito que están vencidas en EE.UU. | **43%** | Principalmente por presión de flujo de caja del cliente |
-| ATRA-US-02 | Deudas incobrables como % de facturas vencidas en EE.UU. | **5%** | — |
-| ATRA-US-03 | Razón #1 de pago tardío en EE.UU. | **Problemas de flujo de caja del cliente (45%)** | — |
-| ATRA-US-04 | Empresas en EE.UU. que reportan tendencia de pago B2B en deterioro | **35%** | Igual porcentaje no reporta cambio; el resto reporta mejora |
-| ATRA-US-05 | Empresas en EE.UU. que aumentaron su oferta de crédito comercial | **70%** | — |
-
-### Canadá (referencia comparativa)
-
-| ID | KPI | Valor exacto | Notas |
-|----|-----|-------------|-------|
-| ATRA-CA-01 | Facturas B2B a crédito que están vencidas en Canadá | **44%** | Leve mejora vs. año anterior |
-| ATRA-CA-02 | Deudas incobrables como % de facturas vencidas en Canadá | **6%** | — |
-| ATRA-CA-03 | Ventas B2B realizadas a crédito en Canadá | **58%** | — |
-| ATRA-CA-04 | Plazo de pago promedio en Canadá | **45 días** desde facturación; pagos tardíos toman el doble en resolverse | — |
 
